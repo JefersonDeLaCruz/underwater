@@ -7,31 +7,31 @@
       <option name="JAVA_CODE" value="true" />
     </context>
   </template>
-  <template name="styles" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;utf-8&quot;?&gt;&#10;&lt;resources&gt;&#10;&#10;    &lt;!-- Estilo base para evitar el error de vinculación por herencia implícita (notación de puntos) --&gt;&#10;    &lt;style name=&quot;TextAppearance.MiApp&quot; parent=&quot;TextAppearance.Material3.BodyMedium&quot; /&gt;&#10;&#10;    &lt;style name=&quot;TextAppearance.MiApp.Title&quot;&gt;&#10;        &lt;item name=&quot;android:textSize&quot;&gt;22sp&lt;/item&gt;&#10;        &lt;item name=&quot;android:textStyle&quot;&gt;bold&lt;/item&gt;&#10;        &lt;item name=&quot;android:textColor&quot;&gt;?attr/colorOnSurface&lt;/item&gt;&#10;    &lt;/style&gt;&#10;&#10;    &lt;style name=&quot;TextAppearance.MiApp.Subtitle&quot;&gt;&#10;        &lt;item name=&quot;android:textSize&quot;&gt;14sp&lt;/item&gt;&#10;        &lt;item name=&quot;android:textColor&quot;&gt;?attr/colorOnSurfaceVariant&lt;/item&gt;&#10;    &lt;/style&gt;&#10;&#10;    &lt;style name=&quot;Widget.MiApp&quot; parent=&quot;&quot; /&gt;&#10;&#10;    &lt;style name=&quot;Widget.MiApp.Button.Primary&quot; parent=&quot;Widget.Material3.Button&quot;&gt;&#10;        &lt;item name=&quot;android:textAllCaps&quot;&gt;false&lt;/item&gt;&#10;        &lt;item name=&quot;cornerRadius&quot;&gt;14dp&lt;/item&gt;&#10;        &lt;item name=&quot;android:paddingLeft&quot;&gt;14dp&lt;/item&gt;&#10;        &lt;item name=&quot;android:paddingRight&quot;&gt;14dp&lt;/item&gt;&#10;        &lt;item name=&quot;android:paddingTop&quot;&gt;12dp&lt;/item&gt;&#10;        &lt;item name=&quot;android:paddingBottom&quot;&gt;12dp&lt;/item&gt;&#10;    &lt;/style&gt;&#10;&#10;    &lt;style name=&quot;Widget.MiApp.Card&quot; parent=&quot;Widget.Material3.CardView.Elevated&quot;&gt;&#10;        &lt;item name=&quot;cardCornerRadius&quot;&gt;18dp&lt;/item&gt;&#10;    &lt;/style&gt;&#10;&#10;&lt;/resources&gt;&#10;" toReformat="false" toShortenFQNames="true">
+  <template name="styles" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;utf-8&quot;?&gt;&#10;&lt;resources&gt;&#10;&#10;    &lt;!-- Estilo base para evitar el error de vinculación por herencia implícita (notación de puntos) --&gt;&#10;    &lt;style name=&quot;TextAppearance.MiApp&quot; parent=&quot;TextAppearance.Material3.BodyMedium&quot; /&gt;&#10;&#10;    &lt;style name=&quot;TextAppearance.MiApp.Title&quot;&gt;&#10;        &lt;item name=&quot;android:textSize&quot;&gt;22sp&lt;/item&gt;&#10;        &lt;item name=&quot;android:textStyle&quot;&gt;bold&lt;/item&gt;&#10;        &lt;item name=&quot;android:textColor&quot;&gt;?attr/colorOnSurface&lt;/item&gt;&#10;    &lt;/style&gt;&#10;&#10;    &lt;style name=&quot;TextAppearance.MiApp.Subtitle&quot;&gt;&#10;        &lt;item name=&quot;android:textSize&quot;&gt;14sp&lt;/item&gt;&#10;        &lt;item name=&quot;android:textColor&quot;&gt;?attr/colorOnSurfaceVariant&lt;/item&gt;&#10;    &lt;/style&gt;&#10;&#10;    &lt;style name=&quot;Widget.MiApp&quot; parent=&quot;&quot; /&gt;&#10;&#10;    &lt;style name=&quot;Widget.MiApp.Button.Primary&quot; parent=&quot;Widget.Material3.Button&quot;&gt;&#10;        &lt;item name=&quot;android:textAllCaps&quot;&gt;false&lt;/item&gt;&#10;        &lt;item name=&quot;cornerRadius&quot;&gt;14dp&lt;/item&gt;&#10;        &lt;item name=&quot;android:paddingLeft&quot;&gt;14dp&lt;/item&gt;&#10;        &lt;item name=&quot;android:paddingRight&quot;&gt;14dp&lt;/item&gt;&#10;        &lt;item name=&quot;android:paddingTop&quot;&gt;12dp&lt;/item&gt;&#10;        &lt;item name=&quot;android:paddingBottom&quot;&gt;12dp&lt;/item&gt;&#10;    &lt;/style&gt;&#10;&#10;    &lt;style name=&quot;Widget.MiApp.Card&quot; parent=&quot;Widget.Material3.CardView.Elevated&quot;&gt;&#10;        &lt;item name=&quot;cardCornerRadius&quot;&gt;18dp&lt;/item&gt;&#10;    &lt;/style&gt;&#10;&#10;&lt;/resources&gt;&#10;" description="" toReformat="false" toShortenFQNames="true">
     <context>
       <option name="ANDROID" value="true" />
       <option name="JAVA_CODE" value="true" />
     </context>
   </template>
-  <template name="btn_primary" value="&lt;ripple xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot;&#10;    android:color=&quot;#33FFFFFF&quot;&gt;&#10;    &lt;item&gt;&#10;        &lt;shape android:shape=&quot;rectangle&quot;&gt;&#10;            &lt;solid android:color=&quot;@color/colorPrimary&quot; /&gt;&#10;            &lt;corners android:radius=&quot;8dp&quot; /&gt;&#10;        &lt;/shape&gt;&#10;    &lt;/item&gt;&#10;&lt;/ripple&gt;" toReformat="false" toShortenFQNames="true">
+  <template name="btn_primary" value="&lt;ripple xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot;&#10;    android:color=&quot;#33FFFFFF&quot;&gt;&#10;    &lt;item&gt;&#10;        &lt;shape android:shape=&quot;rectangle&quot;&gt;&#10;            &lt;solid android:color=&quot;@color/colorPrimary&quot; /&gt;&#10;            &lt;corners android:radius=&quot;8dp&quot; /&gt;&#10;        &lt;/shape&gt;&#10;    &lt;/item&gt;&#10;&lt;/ripple&gt;" description="" toReformat="false" toShortenFQNames="true">
     <context>
       <option name="ANDROID" value="true" />
       <option name="JAVA_CODE" value="true" />
     </context>
   </template>
-  <template name="surface_card" value="&lt;shape xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot;&gt;&#10;    &lt;solid android:color=&quot;@color/colorSecondaryVariant&quot; /&gt;&#10;    &lt;stroke&#10;        android:width=&quot;1dp&quot;&#10;        android:color=&quot;@color/black&quot; /&gt;&#10;    &lt;corners android:radius=&quot;18dp&quot; /&gt;&#10;&lt;/shape&gt;" toReformat="false" toShortenFQNames="true">
+  <template name="surface_card" value="&lt;shape xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot;&gt;&#10;    &lt;solid android:color=&quot;@color/colorSecondaryVariant&quot; /&gt;&#10;    &lt;stroke&#10;        android:width=&quot;1dp&quot;&#10;        android:color=&quot;@color/black&quot; /&gt;&#10;    &lt;corners android:radius=&quot;18dp&quot; /&gt;&#10;&lt;/shape&gt;" description="" toReformat="false" toShortenFQNames="true">
     <context>
       <option name="ANDROID" value="true" />
       <option name="JAVA_CODE" value="true" />
     </context>
   </template>
-  <template name="input" value="&lt;shape xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot;&#10;    android:shape=&quot;rectangle&quot;&gt;&#10;    &lt;solid android:color=&quot;@color/colorSecondaryVariant&quot; /&gt;&#10;    &lt;stroke&#10;        android:width=&quot;1dp&quot;&#10;        android:color=&quot;@color/black&quot; /&gt;&#10;    &lt;corners android:radius=&quot;12dp&quot; /&gt;&#10;    &lt;padding&#10;        android:left=&quot;10dp&quot;&#10;        android:top=&quot;10dp&quot;&#10;        android:right=&quot;10dp&quot;&#10;        android:bottom=&quot;10dp&quot; /&gt;&#10;&lt;/shape&gt;" toReformat="false" toShortenFQNames="true">
+  <template name="input" value="&lt;shape xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot;&#10;    android:shape=&quot;rectangle&quot;&gt;&#10;    &lt;solid android:color=&quot;@color/colorSecondaryVariant&quot; /&gt;&#10;    &lt;stroke&#10;        android:width=&quot;1dp&quot;&#10;        android:color=&quot;@color/black&quot; /&gt;&#10;    &lt;corners android:radius=&quot;12dp&quot; /&gt;&#10;    &lt;padding&#10;        android:left=&quot;10dp&quot;&#10;        android:top=&quot;10dp&quot;&#10;        android:right=&quot;10dp&quot;&#10;        android:bottom=&quot;10dp&quot; /&gt;&#10;&lt;/shape&gt;" description="" toReformat="false" toShortenFQNames="true">
     <context>
       <option name="ANDROID" value="true" />
       <option name="JAVA_CODE" value="true" />
     </context>
   </template>
-  <template name="selector" value="&lt;selector xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot;&gt;&#10;    &lt;item android:state_pressed=&quot;true&quot;&gt;&#10;        &lt;shape&gt;&#10;            &lt;solid android:color=&quot;@color/colorPrimaryVariant&quot; /&gt;&#10;            &lt;corners android:radius=&quot;12dp&quot; /&gt;&#10;        &lt;/shape&gt;&#10;    &lt;/item&gt;&#10;    &lt;item&gt;&#10;        &lt;shape&gt;&#10;            &lt;solid android:color=&quot;@android:color/transparent&quot; /&gt;&#10;            &lt;corners android:radius=&quot;12dp&quot; /&gt;&#10;        &lt;/shape&gt;&#10;    &lt;/item&gt;&#10;&lt;/selector&gt;" toReformat="false" toShortenFQNames="true">
+  <template name="selector" value="&lt;selector xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot;&gt;&#10;    &lt;item android:state_pressed=&quot;true&quot;&gt;&#10;        &lt;shape&gt;&#10;            &lt;solid android:color=&quot;@color/colorPrimaryVariant&quot; /&gt;&#10;            &lt;corners android:radius=&quot;12dp&quot; /&gt;&#10;        &lt;/shape&gt;&#10;    &lt;/item&gt;&#10;    &lt;item&gt;&#10;        &lt;shape&gt;&#10;            &lt;solid android:color=&quot;@android:color/transparent&quot; /&gt;&#10;            &lt;corners android:radius=&quot;12dp&quot; /&gt;&#10;        &lt;/shape&gt;&#10;    &lt;/item&gt;&#10;&lt;/selector&gt;" description="" toReformat="false" toShortenFQNames="true">
     <context>
       <option name="ANDROID" value="true" />
       <option name="JAVA_CODE" value="true" />
@@ -56,6 +56,41 @@
       <option name="ANDROID" value="true" />
       <option name="JAVA_CODE" value="true" />
       <option name="Properties" value="true" />
+    </context>
+  </template>
+  <template name="_item_menu" value="&lt;item&#10;        android:id=&quot;@+id/item_1&quot;&#10;        android:enabled=&quot;true&quot;&#10;        android:icon=&quot;@drawable/article_management&quot;&#10;        android:title=&quot;@string/text_label_articulos&quot;/&gt;" description="" toReformat="false" toShortenFQNames="true">
+    <context>
+      <option name="ANDROID" value="true" />
+      <option name="JAVA_CODE" value="true" />
+      <option name="XML" value="true" />
+    </context>
+  </template>
+  <template name="_menu_event" value="if (id == R.id.item_1) {&#10;                    replaceFragment(new );&#10;                    return true;&#10;                }" description="" toReformat="true" toShortenFQNames="true">
+    <context>
+      <option name="JAVA_CODE" value="true" />
+    </context>
+  </template>
+  <template name="_replace_fragment" value="private void replaceFragment(Fragment fragment) {&#10;        FragmentManager fragmentManager = getSupportFragmentManager();&#10;        FragmentTransaction fragmentTransaction = fragmentManager.beginTransaction();&#10;        fragmentTransaction.replace(R.id.container, fragment);&#10;        fragmentTransaction.commit();&#10;    }" description="" toReformat="true" toShortenFQNames="true">
+    <context>
+      <option name="JAVA_CODE" value="true" />
+    </context>
+  </template>
+  <template name="_base_fragment" value="public PersonaFragment() {&#10;        // Required empty public constructor&#10;    }&#10;&#10;    &#10;    public static PersonaFragment newInstance() {&#10;        PersonaFragment fragment = new PersonaFragment();&#10;        return fragment;&#10;    }&#10;&#10;    @Override&#10;    public void onCreate(Bundle savedInstanceState) {&#10;        super.onCreate(savedInstanceState);&#10;        &#10;    }&#10;&#10;    @Override&#10;    public View onCreateView(LayoutInflater inflater, ViewGroup container,&#10;                             Bundle savedInstanceState) {&#10;        // Inflate the layout for this fragment&#10;        View view = inflater.inflate(R.layout.fragment_persona, container, false);&#10;        &#10;        return view;&#10;    }" description="" toReformat="true" toShortenFQNames="true">
+    <context>
+      <option name="ANDROID" value="true" />
+      <option name="JAVA_CODE" value="true" />
+    </context>
+  </template>
+  <template name="_dialog_mostrar" value="private void mostrarDialog(Persona personaToEdit) {&#10;        MaterialAlertDialogBuilder builder = new MaterialAlertDialogBuilder(getContext());&#10;        View dialogView = getLayoutInflater().inflate(R.layout.dialog_add_persona, null);&#10;        builder.setView(dialogView);&#10;&#10;        TextInputEditText etNombre = dialogView.findViewById(R.id.etNombrePersona);&#10;        &#10;&#10;        boolean isEdit = personaToEdit != null;&#10;        if (isEdit) {&#10;            builder.setTitle(&quot;Editar Persona&quot;);&#10;            //&#10;        } else {&#10;            builder.setTitle(&quot;Registrar Persona&quot;);&#10;        }&#10;&#10;        builder.setPositiveButton(&quot;Guardar&quot;, (dialog, which) -&gt; {&#10;            String nombre = etNombre.getText().toString().trim();&#10;&#10;           &#10;&#10;            Persona p = isEdit ? personaToEdit : new Persona();&#10;            p.nombre = nombre;&#10;&#10;            appDataBase.databaseWriteExcecutor.execute(() -&gt; {&#10;                if (isEdit) {&#10;                    db.personaDao().updatePersona(p);&#10;                } else {&#10;                    db.personaDao().insertPersona(p);&#10;                }&#10;                loadPersonas();&#10;            });&#10;        });&#10;&#10;        builder.setNegativeButton(&quot;Cancelar&quot;, null);&#10;        builder.create().show();&#10;    }" description="" toReformat="true" toShortenFQNames="true">
+    <context>
+      <option name="ANDROID" value="true" />
+      <option name="JAVA_CODE" value="true" />
+    </context>
+  </template>
+  <template name="_db" value="@Database(entities = {Persona.class}, version = 1, exportSchema = true)&#10;public abstract class AppDatabase extends RoomDatabase&#10;{&#10;&#10;    //public abstract PersonaDao personaDao();&#10;&#10;&#10;    private static volatile AppDatabase INSTANCE;&#10;&#10;    public static final ExecutorService dataBaseWriteExecutors = Executors.newFixedThreadPool(4);&#10;&#10;&#10;    //migracione&#10;    public static AppDatabase getINSTANCE(Context context){&#10;&#10;        if(INSTANCE == null){&#10;&#10;            synchronized (AppDatabase.class){&#10;                if (INSTANCE == null) {&#10;                    INSTANCE = Room.databaseBuilder(context.getApplicationContext(), AppDatabase.class, &quot;test_db&quot;).fallbackToDestructiveMigration().build();&#10;                }&#10;            }&#10;        }&#10;&#10;        return INSTANCE;&#10;    }&#10;&#10;&#10;}" toReformat="true" toShortenFQNames="true">
+    <context>
+      <option name="ANDROID" value="true" />
+      <option name="JAVA_CODE" value="true" />
     </context>
   </template>
 </templateSet>
